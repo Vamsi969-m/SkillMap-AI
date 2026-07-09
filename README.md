@@ -15,15 +15,9 @@ Users can submit inputs via the UI and receive a generated roadmap response.
 - `prompts/` — prompt templates used when calling Gemini
 
 ## Tech Stack
-### Client
-- React
-- Vite
-- (Likely) component-based UI: `ProjectCard`, `ResourceCard`, `YouTubeCard`, `RoadmapForm`
+React (Vite) + Node/Express (Gemini via server) in 1 app
+Frontend: React + Vite; Backend: Express + Gemini integration
 
-### Server
-- Express
-- Gemini integration via `server/services/geminiService.js`
-- Routes/controllers under `server/routes/` and `server/controllers/`
 
 ## Setup & Run
 ### 1) Frontend
